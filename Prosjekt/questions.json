@@ -1,0 +1,53 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \{\
+  "title": "\'d8rebro short-form",\
+  "items": [\
+    \{\
+      "id": "q1",\
+      "text": "Hvor lenge har du hatt dine n\'e5v\'e6rende plager?"\
+    \},\
+    \{\
+      "id": "q2",\
+      "text": "Hvor mye smerte har du hatt den siste uken? (0-10)"\
+    \},\
+    \{\
+      "id": "q3",\
+      "text": "Jeg kan utf\'f8re lettere arbeid under en time. (0-10)"\
+    \},\
+    \{\
+      "id": "q4",\
+      "text": "Jeg kan sove p\'e5 natten. (0-10)"\
+    \},\
+    \{\
+      "id": "q5",\
+      "text": "Hvor anspent eller stresset har du kjent deg den siste uken? (0-10)"\
+    \},\
+    \{\
+      "id": "q6",\
+      "text": "I hvilken grad har du kjent deg nedstemt den siste uken? (0-10)"\
+    \},\
+    \{\
+      "id": "q7",\
+      "text": "Hvor stor risiko mener du det er for at dine n\'e5v\'e6rende plager kan bli langvarige? (0-10)"\
+    \},\
+    \{\
+      "id": "q8",\
+      "text": "Hvor stor er sjansen for at du er i arbeid om tre m\'e5neder? (0-10)"\
+    \},\
+    \{\
+      "id": "q9",\
+      "text": "Om plagene \'f8ker, b\'f8r jeg slutte med det jeg holder p\'e5 med. (0-10)"\
+    \},\
+    \{\
+      "id": "q10",\
+      "text": "Jeg b\'f8r ikke utf\'f8re normale aktiviteter med smerten jeg har n\'e5. (0-10)"\
+    \}\
+  ]\
+\}\
+}
